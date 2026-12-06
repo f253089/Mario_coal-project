@@ -1,0 +1,1 @@
+Added 32-bit score, decimal conversion and HUD

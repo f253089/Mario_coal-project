@@ -1,0 +1,1 @@
+Added Goomba, Koopa and shell behaviour
